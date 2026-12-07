@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pyramidal_neuron_layer_reentrancy_blocked
+#print axioms pyramidal_neuron_layer_underpaid_rejected
+#print axioms pyramidal_neuron_layer_zero_owner_rejected
+#print axioms pyramidal_neuron_layer_mint_preserves_cap
+#print axioms pyramidal_neuron_layer_mint_conserves_supply_diff
+end LeanVerify
